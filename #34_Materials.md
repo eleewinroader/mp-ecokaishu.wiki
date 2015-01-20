@@ -323,8 +323,8 @@ All appendix should be coded like below
 
 **g**
 
-Not prepared yet
-Put an sample image.
+Not prepared yet.
+Put a sample image.
 
 --
 
@@ -352,7 +352,6 @@ We might have used this pattern when we have somethings to append.
 **j**
 
 Refer to http://www.eco-kaishu.jp/area/%E6%9D%B1%E4%BA%AC%E9%83%BD/
-
 In the middle of page, you can find an simillar one.
 
 --
