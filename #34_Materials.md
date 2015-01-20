@@ -19,6 +19,9 @@ You can choose a suitable one.
 
 **TEXT**
 
+(dummy) means a text is not prepared.
+Place the dummy text temporally.
+
 A
 
 <h2>練馬区で不用品回収をお考えの方へ
@@ -187,9 +190,10 @@ F
 
 明確な料金体系やエコ回収後までしっかり責任を持ってリユース・リサイクルを行う仕組みに共感して頂き、
 エコランドは60社以上の優良企業様と提携・協力をさせて頂いております。
-G_1_東急ベル.gif
-G_2_logotype01_01.gif
-G_3_150111_プラウドオーナーず.jpg
+
+* G_1_東急ベル.gif
+* G_2_logotype01_01.gif
+* G_3_150111_プラウドオーナーず.jpg
 
 
 --
@@ -218,25 +222,28 @@ H
 <h4>見積依頼
 
 HPで、詳しく料金がわかります。そのままお申し込みもできます。お急ぎの方はコールセンターまでお電話ください。きちんとご料金を案内します。
+
 <a>見積サンプル
 
-H_1_131019_コンシェルジュ_田野實_1.jpg
-H_1_131019_コンシェルジュ_田野實_2.jpg
+* H_1_131019_コンシェルジュ_田野實_1.jpg
+* H_1_131019_コンシェルジュ_田野實_2.jpg
 
 --
 
 <h4>集荷
 
 到着前にお電話で確認のうえ、お伺いします。お部屋を傷つけないよう、てきぱきとまとめて運びだします。
-H_2_141029_ご利用の流れ_8.JPG
-H_2_141029_ご利用の流れ_21.jpg
+
+* H_2_141029_ご利用の流れ_8.JPG
+* H_2_141029_ご利用の流れ_21.jpg
 
 --
 
 <h4>決済
 
 作業終了後、現金またはクレジットカードにてご清算いただきます。お見積額から料金が変わることはありません。
-H_3_141029_ご利用の流れ_24.JPG
+
+* H_3_141029_ご利用の流れ_24.JPG
 
  --
 
@@ -254,6 +261,7 @@ I
 私も今どうもその約束人に対してものの所へ出ならた。どうしても事実へ演説院はけっしてどんな就職ですでだけ(dummy)
 
 --
+
 (It's already operated by wordpress. The data is driven from "voices" posts. 
 If you can control wordpress, go ahead. Otherwise, bring dummy texts, and code it.)
 
@@ -266,5 +274,92 @@ J
 私も今どうもその約束人に対してものの所へ出ならた。どうしても事実へ演説院はけっしてどんな就職ですでだけ(dummy)
 
 --
+
 (It's already operated by wordpress. The data is driven from "faq" posts. 
 If you can control wordpress, go ahead. Otherwise, bring dummy texts, and code it.)
+
+
+------------------------------------------
+------------------------------------------
+
+**a**
+
+`<h2>`
+
+--
+
+**b**
+
+All of the link with a telephone num, put
+`<a onclick="ga('send', 'event', 'tel', '発信', '下層', 1, {'nonInteraction': 1});" href="tel:0120530539">`
+
+--
+
+**c**
+
+Place an icon as you think fit with sentences.
+
+--
+
+**d**
+
+It's a contact banner.
+
+--
+
+**e**
+
+`<h3>`
+
+--
+
+**f**
+
+It's an appendix.
+All appendix should be coded like below
+`<p class="footnote"><small>TEXTTEXTTEXTTEXTTEXTTEXT</small></p>`
+
+--
+
+**g**
+
+Not prepared yet
+Put an sample image.
+
+--
+
+**h**
+
+In this zone,
+Staff images will be placed, and operated by owl-slide.
+owl-slide refer to http://owlgraphic.com/owlcarousel/demos/custom.html
+It's the same slide plugin as one applied in the home.
+
+In the upper area is for concierge staff.
+On the other area is for colleting staff.
+
+Drag images and names of staff from http://www.eco-kaishu.jp/staff/.
+
+--
+
+**i**
+
+You'd better to make a pattern.
+We might have used this pattern when we have somethings to append.
+
+--
+
+**j**
+
+Refer to http://www.eco-kaishu.jp/area/%E6%9D%B1%E4%BA%AC%E9%83%BD/
+
+In the middle of page, you can find an simillar one.
+
+--
+
+**k**
+
+There is an exampl. Refer to http://www.eco-kaishu.jp/problems/
+
+And the link is 
+http://www.eco-kaishu.jp/wp-content/themes/ecokaishu/assets/pdf/%E9%9B%86%E8%8D%B7%E8%A6%8B%E7%A9%8D.pdf
