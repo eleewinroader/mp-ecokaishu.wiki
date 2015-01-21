@@ -26,7 +26,7 @@ Prospective customers who get rid of unwanted items
 
 **Appealing points**
 
-Simply inform about items are unavailable to collect
+Simply inform about unavailable items to collect
 
 --
 
