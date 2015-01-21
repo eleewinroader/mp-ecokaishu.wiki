@@ -21,7 +21,7 @@
 
 **Target user**
 
-Prospective cusomers who dispose unwanted items
+Prospective cusomers who Prospective cusomers who get rid of unwanted items
 
 --
 
