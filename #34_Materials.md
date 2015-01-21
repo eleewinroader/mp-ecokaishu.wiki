@@ -1,4 +1,4 @@
-**General layout**
+# LAYOUT
 
 http://adobe.ly/1C6rpnm
 
@@ -7,7 +7,7 @@ Also can find : Creative Cloud Files ▸ 02_作業ファイル ▸ 05_WEB ▸ 02
 ------------------------------------------
 ------------------------------------------
 
-**IMAGES**
+# IMAGE
 
 images: Creative Cloud Files > 02_作業ファイル > 05_WEB > 02_www.eco-kaishu.jp > 150120_エリア・アイテム素材
 
@@ -17,7 +17,7 @@ You can choose a suitable one.
 ------------------------------------------
 ------------------------------------------
 
-**TEXT**
+# TEXT
 
 (dummy) means a text is not prepared.
 Place the dummy text temporally.
