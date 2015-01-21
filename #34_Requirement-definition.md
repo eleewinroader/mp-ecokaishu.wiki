@@ -21,7 +21,7 @@
 
 **Target user**
 
-Prospective cusomers who Prospective cusomers who get rid of unwanted items
+Prospective customers who get rid of unwanted items
 
 --
 
