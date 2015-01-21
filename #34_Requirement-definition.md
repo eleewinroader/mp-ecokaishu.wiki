@@ -8,7 +8,7 @@
 **Purpose**
 
 1. Display target pages within the first page of search engine.
-2. To maintain or boost conversion from those page.
+2. To maintain or boost conversion from those pages.
 3. To contribute to sales
 
 --
