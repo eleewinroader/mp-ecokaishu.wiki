@@ -11,11 +11,11 @@
 
 ![](https://raw.github.com/wiki/eleewinroader/mp-ecokaishu/images/150122_grid_1.gif)
 
-* A single `.container` including columns in `<article>` .
+* Basically, **a single `.container`** including columns in `<article>` .
 * Depending on the layout, `.container` can be multiple.
 * Put `.col` on every column.
-* Do not include other columns in a column.
-* Specify the column of right side putting `.last` to float to the right.
+* **Do not include the other columns in a column**.
+* Specify **the column of right side putting `.last`** to float to the right.
 * The `.last` triggers jQuery(`$(".last").after("<div class='clear'></div>");`) clearing peroperties of float.
 
 ## Regulations for bigger screens than 769 pixels
