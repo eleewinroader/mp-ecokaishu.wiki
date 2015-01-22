@@ -9,7 +9,7 @@
 
 ## Basic regulations
 
-![](https://raw.github.com/wiki/eleewinroader/mp-ecokaishu/150122_grid_1.gif)
+![](https://raw.github.com/wiki/eleewinroader/mp-ecokaishu/images/150122_grid_1.gif)
 
 * A single `.container` including columns in `<article>` .
 * Depending on the layout, `.container` can be multiple.
@@ -24,7 +24,7 @@
 * A column width (`.col`) : 75 pixels
 * Margin of a column on the sides : 10 pixels
 
-![](https://raw.github.com/wiki/eleewinroader/mp-ecokaishu/150122_grid_b.gif)
+![](https://raw.github.com/wiki/eleewinroader/mp-ecokaishu/images/150122_grid_b.gif)
 
 The column width is converted into percentage.
 It is because to make the width flexible regardless of its devices.
@@ -34,7 +34,7 @@ It is because to make the width flexible regardless of its devices.
 The `.container` has 1.0rem padding property on the both sides
 to have spaces of both sides on the smaller screen.
 
-![](https://raw.github.com/wiki/eleewinroader/mp-ecokaishu/150122_grid_s.gif)
+![](https://raw.github.com/wiki/eleewinroader/mp-ecokaishu/images/150122_grid_s.gif)
 
 ## _common.scss
 
