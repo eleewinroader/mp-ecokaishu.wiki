@@ -67,7 +67,7 @@ Taxonomy
 
 #### 3. Display the recent 6 staffwords at home
 
-![150127_view_staff](https://cloud.githubusercontent.com/assets/6733350/5930598/baa5f9ee-a6d4-11e4-9f2e-f378b465c9bf.gif)
+![150127_view_home](https://cloud.githubusercontent.com/assets/6733350/5930607/cf87d7ec-a6d4-11e4-82d5-51f9ef3abccd.gif)
 
 * The recent 6 staffwords posts regardless of authors
 * Texts
@@ -79,7 +79,7 @@ Taxonomy
 
 #### 4. Display the recent 6 staffwords at /staff/XXXX 
 
-![](https://raw.github.com/wiki/eleewinroader/mp-ecokaishu/images/150127_view_staff.gif)
+![150127_view_staff](https://cloud.githubusercontent.com/assets/6733350/5930598/baa5f9ee-a6d4-11e4-9f2e-f378b465c9bf.gif)
 
 * The profile image and name, belongs, years to enter
 * The recent 10 staffwords posts of the staff as default
