@@ -67,7 +67,7 @@ Taxonomy
 
 #### 3. Display the recent 6 staffwords at home
 
-![](https://raw.github.com/wiki/eleewinroader/mp-ecokaishu/images/150127_view_home.gif)
+![view of home](https://raw.github.com/wiki/eleewinroader/mp-ecokaishu/images/150127_view_home.gif)
 
 * The recent 6 staffwords posts regardless of authors
 * Texts
