@@ -23,6 +23,12 @@ Easy and Simple, based on white
 
 ***
 
+## Screen mocks
+
+http://invis.io/6F22OXRRS
+
+***
+
 ## Functional requirements
 
 #### 1. Make avaible to post by e-mail
@@ -61,7 +67,7 @@ Taxonomy
 
 #### 3. Display the recent 6 staffwords at home
 
-![](img)
+![](https://raw.github.com/wiki/eleewinroader/mp-ecokaishu/images/150127_view_home.gif)
 
 * The recent 6 staffwords posts regardless of authors
 * Texts
@@ -73,7 +79,7 @@ Taxonomy
 
 #### 4. Display the recent 6 staffwords at /staff/XXXX 
 
-![](img)
+![](https://raw.github.com/wiki/eleewinroader/mp-ecokaishu/images/150127_view_staff.gif)
 
 * The profile image and name, belongs, years to enter
 * The recent 10 staffwords posts of the staff as default
