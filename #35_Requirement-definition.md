@@ -79,7 +79,7 @@ Taxonomy
 
 #### 4. Display the recent 6 staffwords at /staff/XXXX 
 
-![](https://raw.github.com/wiki/eleewinroader/mp-ecokaishu/images/150127_view_staff.gif)
+![](https://github.com/eleewinroader/mp-ecokaishu/images/150127_view_staff.gif)
 
 * The profile image and name, belongs, years to enter
 * The recent 10 staffwords posts of the staff as default
