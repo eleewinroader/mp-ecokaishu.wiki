@@ -2,9 +2,9 @@
 
 ### Target Pages
 
-* https://www.eco-kaishu.jp/contact2/
-* https://www.eco-kaishu.jp/contact2/confirm
-* https://www.eco-kaishu.jp/contact2/thanks
+* https://www.eco-kaishu.jp/campaign/aucfan
+* https://www.eco-kaishu.jp/campaign/aucfan/confirm
+* https://www.eco-kaishu.jp/campaign/aucfan/thanks
 
 ### Purpose
 
@@ -65,9 +65,9 @@ post
 Input > Confirm > Thanks 
 
 ##### Url
-* Input : https://www.eco-kaishu.jp/contact2/
-* Confirm : https://www.eco-kaishu.jp/contact2/confirm
-* Thanks : https://www.eco-kaishu.jp/contact2/thanks
+* Input : https://www.eco-kaishu.jp/campaign/aucfan/
+* Confirm : https://www.eco-kaishu.jp/campaign/aucfan/confirm
+* Thanks : https://www.eco-kaishu.jp/campaign/aucfan/thanks
 
 #### 3. Form elements
 
@@ -152,7 +152,6 @@ mail_contact@eco-land.jp
 引き取り希望日 : (afUserCltDate)
 申込時刻：(DATE)
 受付番号：(Form receipt number)
-
 ```
 
 #### 6. Add "直接引取りキャンペーンについて" to contacform 
