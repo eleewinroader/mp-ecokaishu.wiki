@@ -30,9 +30,15 @@ Easy and Simple, based on white
 
 * Input
 
-![150204_aucfan_mock](https://cloud.githubusercontent.com/assets/6733350/6032875/da33b6e8-ac51-11e4-81b7-2f497a0c90a5.jpg)
+![150204_aucfan_mock_1](https://cloud.githubusercontent.com/assets/6733350/6033819/fb255080-ac5d-11e4-9749-03103702f9db.gif)
+
+* Confirm
+
+![150204_aucfan_mock_2](https://cloud.githubusercontent.com/assets/6733350/6033816/f71684a0-ac5d-11e4-9f73-2d8fa56f7f9f.gif)
 
 * Thanks
+
+![150204_aucfan_mock_3](https://cloud.githubusercontent.com/assets/6733350/6033817/f73326c8-ac5d-11e4-90f0-5eef23a2750c.gif)
 
 ### Results
 
