@@ -18,8 +18,8 @@ Creative Cloud Files ▸ 02_作業ファイル ▸ 05_WEB ▸ 02_www.eco-kaishu.
 
 ### Input
 
-** 梱包配送料 不要!! **
-appealing.png
+**梱包配送料 不要!!** (appealing.png)
+
 
 エコオク！にて、通常発生してしまう梱包配送料を支払うことなく、
 現場引取にて商品を受け取りことが可能です。
