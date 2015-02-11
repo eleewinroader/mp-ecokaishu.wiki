@@ -39,11 +39,14 @@ http://invis.io/6F22OXRRS
 
 Format(1)
 
-* To : xxxxxx@mail.com
+* To : wp@eco-land.jp
 * From : Registerd as staff's e-mail
 * Contents include
     - Words around 140 letters
     - Only one image
+
+Applying the wordpress plugin "Postie"
+
 
 #### 2. Restore the contents of e-mail to DB
 
